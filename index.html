@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Snake (JavaScript)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">Snake</div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <main class="container">
+    <section class="hud">
+      <div class="hud-item">Score: <span id="score">0</span></div>
+      <div class="hud-item">Recorde: <span id="best">0</span></div>
+      <div class="hud-item">Nível: <span id="level">1</span></div>
+      <div class="hud-item">Grid: <span id="gridInfo">20×20</span></div>
+    </section>
+
+    <canvas id="game" width="520" height="520"></canvas>
+
+    <section class="controls">
+      <div class="row wrap">
+        <button id="btnStart">⏵ Jogar</button>
+        <button id="btnPause">⏸ Pausar</button>
+        <button id="btnReset">↺ Reiniciar</button>
+
+        <label class="switch-labeled">
+          <input id="chkWalls" type="checkbox" checked />
+          <span class="switch"></span>
+          <em>Parede sólida</em>
+        </label>
+
+        <label class="switch-labeled">
+          <input id="chkEndless" type="checkbox" />
+          <span class="switch"></span>
+          <em>Sem fim (↑ grid)</em>
+        </label>
+      </div>
+
+      <div class="row wrap">
+        <div class="control">
+          <label>Velocidade base</label>
+          <select id="speed">
+            <option value="8">Lento</option>
+            <option value="12" selected>Médio</option>
+            <option value="16">Rápido</option>
+            <option value="22">Insano</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label>Skin</label>
+          <select id="skin">
+            <option value="classic" selected>Clássico</option>
+            <option value="neon">Neon</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label>Som</label>
+          <div class="row">
+            <label class="switch-labeled compact">
+              <input id="chkSound" type="checkbox" checked />
+              <span class="switch"></span>
+              <em>On</em>
+            </label>
+            <input id="vol" type="range" min="0" max="1" step="0.01" value="0.6" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="help">
+      Setas/WASD: mover • Espaço/P: pausa • R: reiniciar
+    </section>
+  </main>
+
+  <script src="./renderer.js"></script>
+</body>
+</html>

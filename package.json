@@ -1,0 +1,17 @@
+{
+  "name": "snake-js-electron",
+  "version": "1.0.0",
+  "description": "Jogo da Cobrinha em JavaScript rodando como app (Electron).",
+  "main": "main.js",
+  "author": "Você",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "package": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
